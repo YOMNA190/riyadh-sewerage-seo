@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { Droplets, ShieldCheck, Wrench, Zap, Search } from "lucide-react";
+import { ShieldCheck, Wrench, Zap } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -11,12 +11,6 @@ const services = [
     title: "تسليك مجاري بالكمبروسر",
     desc: "نستخدم أحدث أجهزة الضغط والكمبروسر لتسليك المجاري بسرعة فائقة دون حفر أو تكسير. حل نهائي لجميع أنواع الانسدادات.",
     image: "/images/service-1.jpg",
-  },
-  {
-    icon: <Search size={32} />,
-    title: "كشف تسربات المياه",
-    desc: "أحدث الأجهزة الإلكترونية لكشف تسربات المياه بالرياض بدون تكسير. تقارير معتمدة وحلول فورية للمشاكل.",
-    image: "/images/service-2.jpg",
   },
   {
     icon: <ShieldCheck size={32} />,
@@ -99,8 +93,8 @@ export default function ServicesSection() {
           </p>
         </div>
 
-        {/* Service Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {/* Service Cards - Changed to grid-cols-1 md:grid-cols-3 for 3 items */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {services.map((service, i) => (
             <div
               key={i}

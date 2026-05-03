@@ -218,7 +218,7 @@ export async function seedDatabase() {
     "الياسمين", "الصحافة", "الملقا", "النرجس", "حي الشفاء",
     "نمار", "حي لبن", "الروضة", "العليا", "المروج",
   ];
-  const services = ["تسليك مجاري", "كشف تسربات", "تنظيف خزانات", "تسليك بالكمبروسر"];
+  const services = ["تسليك مجاري", "تنظيف خزانات", "تسليك بالكمبروسر"];
   const statuses: ("new" | "in_progress" | "completed" | "cancelled")[] = ["new", "in_progress", "completed", "completed", "completed"];
   const sources: ("website" | "whatsapp" | "phone" | "referral")[] = ["website", "whatsapp", "phone", "phone", "referral"];
 

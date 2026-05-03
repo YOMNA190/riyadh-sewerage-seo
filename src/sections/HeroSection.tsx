@@ -41,7 +41,7 @@ export default function HeroSection() {
           className="font-ibm text-lg sm:text-xl mb-8 max-w-2xl mx-auto leading-relaxed animate-fade-in-up animate-delay-200"
           style={{ color: "var(--text-secondary)" }}
         >
-          أفضل شركة تسليك مجاري بالرياض — شفط بيارات — تنظيف خزانات. أحدث
+          أفضل شركة تسليك مجاري بالرياض — تنظيف خزانات. أحدث
           equipment وكادر محترف. حل فوري وضمان شامل.
         </p>
 

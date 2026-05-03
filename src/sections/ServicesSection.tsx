@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { Zap, Droplets, ShieldCheck, Wrench } from "lucide-react";
+import { Droplets, ShieldCheck, Wrench, Zap, Search } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -9,13 +9,13 @@ const services = [
   {
     icon: <Zap size={32} />,
     title: "تسليك مجاري بالكمبروسر",
-    desc: "نستخدم أحدث أجهزة الكمبروسر الهوائي لفك انسداد المجاري بسرعة فائقة دون حفر أو تكسير. حل نهائي لجميع أنواع الانسدادات.",
+    desc: "نستخدم أحدث أجهزة الضغط والكمبروسر لتسليك المجاري بسرعة فائقة دون حفر أو تكسير. حل نهائي لجميع أنواع الانسدادات.",
     image: "/images/service-1.jpg",
   },
   {
-    icon: <Droplets size={32} />,
-    title: "شفط بيارات بالرياض",
-    desc: "شفط البيارات وتنظيفها باستخدام شاحنات الشفط المتخصصة. نصلك في أي وقت وفي أي مكان بالرياض.",
+    icon: <Search size={32} />,
+    title: "كشف تسربات المياه",
+    desc: "أحدث الأجهزة الإلكترونية لكشف تسربات المياه بالرياض بدون تكسير. تقارير معتمدة وحلول فورية للمشاكل.",
     image: "/images/service-2.jpg",
   },
   {

@@ -2,11 +2,9 @@ import { Wrench, Phone, MessageCircle, MapPin } from "lucide-react";
 
 const serviceLinks = [
   "تسليك مجاري",
-  "شفط بيارات",
   "تنظيف خزانات",
   "تسليك بالكمبروسر",
   "صيانة مجاري",
-  "شفط مجاري",
 ];
 
 const neighborhoods = [
@@ -42,7 +40,7 @@ export default function Footer() {
               <span className="font-cairo font-semibold text-lg">تسليك مجاري الرياض</span>
             </div>
             <p className="font-ibm text-sm leading-relaxed mb-4" style={{ color: "var(--text-secondary)" }}>
-              شركة متخصصة في تسليك المجاري وشفط البيارات وتنظيف الخزانات بالرياض.
+              شركة متخصصة في تسليك المجاري وتنظيف الخزانات بالرياض.
               نخدم جميع أحياء الرياض على مدار الساعة بأحدث المعدات وضمان شامل على جميع الأعمال.
             </p>
             <div className="flex items-center gap-3">

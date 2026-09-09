@@ -142,7 +142,7 @@ export default function ServicesSection() {
                   {service.desc}
                 </p>
                 <a
-                  href="tel:+966554027266"
+                  href="tel:+966535341960"
                   className="inline-flex items-center gap-2 mt-4 text-sm font-ibm font-medium transition-colors hover:opacity-80"
                   style={{ color: "var(--accent)" }}
                 >

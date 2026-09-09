@@ -32,19 +32,19 @@ export default function TopBar() {
 
       {/* Center - Phone */}
       <a
-        href="tel:+966554027266"
+        href="tel:+966535341960"
         className="hidden sm:flex items-center gap-2 font-mono-stats text-lg"
         style={{ color: "var(--text-primary)" }}
       >
         <span className="text-xs font-ibm" style={{ color: "var(--text-muted)" }}>
           اتصل الآن
         </span>
-        0554027266
+        +966 53 534 1960
       </a>
 
       {/* Left side (RTL: appears right in visual) - WhatsApp */}
       <a
-        href="https://wa.me/966554027266"
+        href="https://wa.me/966535341960"
         target="_blank"
         rel="noopener noreferrer"
         className="flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-ibm transition-all hover:scale-105"

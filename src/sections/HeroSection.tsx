@@ -48,14 +48,14 @@ export default function HeroSection() {
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12 animate-fade-in-up animate-delay-300">
           <a
-            href="tel:+966554027266"
+            href="tel:+966535341960"
             className="btn-accent text-base px-8 py-4"
           >
             <Phone size={20} />
-            اتصل الآن: 0554027266
+            اتصل الآن: +966 53 534 1960
           </a>
           <a
-            href="https://wa.me/966554027266"
+            href="https://wa.me/966535341960"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-8 py-4 rounded-full text-base font-cairo font-semibold transition-all hover:scale-105"

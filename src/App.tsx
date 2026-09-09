@@ -9,6 +9,7 @@ import NeighborhoodsSection from "@/sections/NeighborhoodsSection";
 import FAQSection from "@/sections/FAQSection";
 import DashboardSection from "@/sections/DashboardSection";
 import Footer from "@/sections/Footer";
+import CallToActionModal from "@/components/CallToActionModal";
 
 export default function App() {
   return (
@@ -26,6 +27,7 @@ export default function App() {
       </main>
       <Footer />
       <StickyFABs />
+      <CallToActionModal />
     </div>
   );
 }

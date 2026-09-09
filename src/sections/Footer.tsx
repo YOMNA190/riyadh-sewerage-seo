@@ -45,7 +45,7 @@ export default function Footer() {
             </p>
             <div className="flex items-center gap-3">
               <a
-                href="tel:+966554027266"
+                href="tel:+966535341960"
                 className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-ibm font-medium"
                 style={{
                   background: "rgba(34,197,94,0.15)",
@@ -54,10 +54,10 @@ export default function Footer() {
                 }}
               >
                 <Phone size={14} />
-                0554027266
+                +966 53 534 1960
               </a>
               <a
-                href="https://wa.me/966554027266"
+                href="https://wa.me/966535341960"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-ibm font-medium"
@@ -82,7 +82,7 @@ export default function Footer() {
               {serviceLinks.map((link) => (
                 <li key={link}>
                   <a
-                    href="tel:+966554027266"
+                    href="tel:+966535341960"
                     className="font-ibm text-sm transition-colors hover:text-[var(--accent)]"
                     style={{ color: "var(--text-secondary)" }}
                   >
@@ -124,14 +124,14 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-4">
             <a
-              href="tel:+966554027266"
+              href="tel:+966535341960"
               className="font-mono-stats text-sm"
               style={{ color: "var(--accent)" }}
             >
-              0554027266
+              +966 53 534 1960
             </a>
             <a
-              href="https://wa.me/966554027266"
+              href="https://wa.me/966535341960"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-full transition-transform hover:scale-110"

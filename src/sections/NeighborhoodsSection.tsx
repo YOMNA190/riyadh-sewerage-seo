@@ -157,7 +157,7 @@ export default function NeighborhoodsSection() {
         {/* CTA */}
         <div ref={ctaRef} className="text-center mt-8">
           <a
-            href="tel:+966554027266"
+            href="tel:+966535341960"
             className="btn-accent text-base px-8 py-4 inline-flex items-center gap-2"
           >
             <Phone size={18} />

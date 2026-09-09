@@ -245,7 +245,7 @@ export default function ReviewsSection() {
         {/* CTA */}
         <div className="text-center mt-10">
           <a
-            href="tel:+966554027266"
+            href="tel:+966535341960"
             className="btn-accent text-base px-8 py-4"
           >
             انضم لعملائنا الراضين — اتصل الآن

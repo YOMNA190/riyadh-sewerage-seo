@@ -5,7 +5,7 @@ export default function StickyFABs() {
     <div className="fixed bottom-6 right-6 z-[60] flex flex-col gap-3">
       {/* Phone Button */}
       <a
-        href="tel:+966554027266"
+        href="tel:+966535341960"
         className="pulse-btn flex items-center justify-center w-14 h-14 rounded-full shadow-lg transition-transform hover:scale-110"
         style={{
           background: "var(--phone)",
@@ -19,7 +19,7 @@ export default function StickyFABs() {
 
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/966554027266"
+        href="https://wa.me/966535341960"
         target="_blank"
         rel="noopener noreferrer"
         className="pulse-btn flex items-center justify-center w-14 h-14 rounded-full shadow-lg transition-transform hover:scale-110"

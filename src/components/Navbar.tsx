@@ -68,7 +68,7 @@ export default function Navbar() {
           </a>
         ))}
         <a
-          href="tel:+966554027266"
+          href="tel:+966535341960"
           className="btn-accent text-sm"
         >
           احصل على عرض
@@ -105,7 +105,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+966554027266"
+            href="tel:+966535341960"
             className="btn-accent mt-4"
             onClick={() => setMenuOpen(false)}
           >
